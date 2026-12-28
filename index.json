@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "VodPlus 插件源",
   "indexUrl": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/index.json",
-  "updatedAt": "2026-12-28T21:18:03+08:00",
+  "updatedAt": "2026-12-28T21:21:22+08:00",
   "items": [
     {
       "id": "org.jmwpower.cctv",
@@ -41,6 +41,26 @@
       "createdAt": "2026-12-28T21:18:03+08:00",
       "updatedAt": "2026-12-28T21:18:03+08:00",
       "icon": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/icons\/org.jmwpower.tingplayer.png"
+    },
+    {
+      "id": "org.jmwpower.nitter",
+      "name": "Twitter",
+      "version": "0.8.0",
+      "versionCode": 800,
+      "abi": "any",
+      "categories": [
+        "source"
+      ],
+      "description": "一个简单，不用登录，但是能给你媲美原生体验的推特插件。",
+      "developer": "jmwpower",
+      "file": "vpm\/vodplus-nitter-v0.8.0-any.vpm",
+      "size": 160047,
+      "sha256": "ba39ae78ed47e4a8aa70739320553ee1b3821b893ba3eb1e64729b938af48e6e",
+      "url": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/vpm\/vodplus-nitter-v0.8.0-any.vpm",
+      "hide": 0,
+      "createdAt": "2026-12-28T21:21:22+08:00",
+      "updatedAt": "2026-12-28T21:21:22+08:00",
+      "icon": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/icons\/org.jmwpower.nitter.png"
     }
   ]
 }
