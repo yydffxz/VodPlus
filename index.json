@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "VodPlus 插件源",
   "indexUrl": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/index.json",
-  "updatedAt": "2026-12-28T21:23:08+08:00",
+  "updatedAt": "2026-12-28T21:24:31+08:00",
   "items": [
     {
       "id": "org.jmwpower.cctv",
@@ -81,6 +81,24 @@
       "createdAt": "2026-12-28T21:22:09+08:00",
       "updatedAt": "2026-12-28T21:22:09+08:00",
       "icon": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/icons\/org.jmwpower.invidious.png"
+    },
+    {
+      "id": "org.jmwpower.duojutingshu",
+      "name": "多聚听书（须听书播放器）",
+      "version": "0.1.12",
+      "versionCode": 112,
+      "abi": "arm64-v8a",
+      "categories": [],
+      "description": "多聚听书，十二平台听书与多音色。须听书播放器。",
+      "developer": "jmwpower",
+      "file": "vpm\/vodplus-duojutingshu-v0.1.12-arm64-v8a.vpm",
+      "size": 4426071,
+      "sha256": "97511c75783a499bf6abb812e5df93a3a2044202b3cc8fcbd77174d49419613b",
+      "url": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/vpm\/vodplus-duojutingshu-v0.1.12-arm64-v8a.vpm",
+      "hide": 0,
+      "createdAt": "2026-12-28T21:24:31+08:00",
+      "updatedAt": "2026-12-28T21:24:31+08:00",
+      "icon": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/icons\/org.jmwpower.duojutingshu.png"
     }
   ]
 }
