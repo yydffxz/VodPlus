@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "VodPlus 插件源",
   "indexUrl": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/index.json",
-  "updatedAt": "2026-12-28T21:21:22+08:00",
+  "updatedAt": "2026-12-28T21:22:09+08:00",
   "items": [
     {
       "id": "org.jmwpower.cctv",
@@ -61,6 +61,26 @@
       "createdAt": "2026-12-28T21:21:22+08:00",
       "updatedAt": "2026-12-28T21:21:22+08:00",
       "icon": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/icons\/org.jmwpower.nitter.png"
+    },
+    {
+      "id": "org.jmwpower.invidious",
+      "name": "YouTuBe-Kl",
+      "version": "0.1.19",
+      "versionCode": 119,
+      "abi": "any",
+      "categories": [
+        "source"
+      ],
+      "description": "YouTube 影片瀏覽與搜尋，推送殼子播放。",
+      "developer": "jmwpower",
+      "file": "vpm\/vodplus-invidious-v0.1.19-any.vpm",
+      "size": 65000,
+      "sha256": "37412334aa6ef8dd5ea6549ce67619cd90bbd459b5952ea909ac8c9e243aa09e",
+      "url": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/vpm\/vodplus-invidious-v0.1.19-any.vpm",
+      "hide": 0,
+      "createdAt": "2026-12-28T21:22:09+08:00",
+      "updatedAt": "2026-12-28T21:22:09+08:00",
+      "icon": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/icons\/org.jmwpower.invidious.png"
     }
   ]
 }
