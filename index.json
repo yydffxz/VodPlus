@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "VodPlus 插件源",
   "indexUrl": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/index.json",
-  "updatedAt": "2026-12-28T21:24:31+08:00",
+  "updatedAt": "2026-12-31T23:44:11+08:00",
   "items": [
     {
       "id": "org.jmwpower.cctv",
@@ -99,6 +99,28 @@
       "createdAt": "2026-12-28T21:24:31+08:00",
       "updatedAt": "2026-12-28T21:24:31+08:00",
       "icon": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/icons\/org.jmwpower.duojutingshu.png"
+    },
+    {
+      "id": "org.jsc233.pdf",
+      "name": "PDF阅读",
+      "version": "1.2.0",
+      "versionCode": 6,
+      "abi": "any",
+      "categories": [
+        "source",
+        "handler",
+        "tool"
+      ],
+      "description": "扫描目录里的 PDF 自动上架到点播，点开进阅读页上下滑动看。默认扫描 \/storage\/emulated\/0\/VodPlus\/localfiles\/pdf，模块页可改路径。不会自动切换你的点播配置，需要时在模块页手动切换或把站源条目加到现有配置。",
+      "developer": "tg-2333",
+      "file": "vpm\/vodplus-org.jsc233.pdf-v1.2.0-any.vpm",
+      "size": 23680,
+      "sha256": "bdc54fcd0cb80c16e86c6db6c67453aca2fabac49c74376b7120339e4fce3a8f",
+      "url": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/vpm\/vodplus-org.jsc233.pdf-v1.2.0-any.vpm",
+      "hide": 0,
+      "createdAt": "2026-12-31T23:44:11+08:00",
+      "updatedAt": "2026-12-31T23:44:11+08:00",
+      "icon": "https:\/\/raw.githubusercontent.com\/yydffxz\/VodPlus\/main\/icons\/org.jsc233.pdf.png"
     }
   ]
 }
